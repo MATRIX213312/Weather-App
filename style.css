@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box {
+  width: 390px;
+  height: 844px;
+  background: linear-gradient(
+    to bottom,
+    #1e2a78 0%,
+    #2e2f8f 35%,
+    #4b3fa3 65%,
+    #6a3ea1 100%
+  );
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-shadow:
+    0 100px 100px rgba(0, 0, 0, 0.6),
+    0 0 100px rgba(122, 72, 255, 0.35),
+    0 0 120px rgba(122, 72, 255, 0.25);
+}
+
+#city {
+  width: 100%;
+  height: 55px;
+  border-radius: 40px;
+  border: 2px solid #6f5bff;
+  background: rgba(255, 255, 255, 0.05);
+  padding-left: 20px;
+  font-size: 18px;
+  color: white;
+  outline: none;
+  margin-bottom: 15px;
+}
+
+#city::placeholder {
+  color: #ddd;
+}
+
+.wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.temp {
+  font-size: 80px;
+  font-weight: bold;
+}
+
+.city-name {
+  font-size: 26px;
+  margin-top: 10px;
+}
+
+.minmax {
+  font-size: 18px;
+  opacity: 0.8;
+  margin-top: 5px;
+}
+
+.icon {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.bottom-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.texts-p {
+  display: flex;
+  justify-content: center;
+  color: white;
+}
+
+.p-today {
+  font-size: 18px;
+}
+.footer {
+  display: flex;
+  justify-content: center;
+}
+
+.search-btn {
+  width: 100%;
+  height: 65px;
+  border-radius: 40px;
+  background: #ddb130;
+  color: #362a84;
+  font-weight: 700;
+  font-size: 22px;
+  border: none;
+  cursor: pointer;
+}
